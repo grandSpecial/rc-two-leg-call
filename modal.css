@@ -1,0 +1,43 @@
+.rc-two-leg-modal {
+    position: fixed;
+    z-index: 9999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .rc-two-leg-modal-content {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 0;
+    max-width: 400px;
+    width: 100%;
+    text-align: center;
+  }
+
+.rc-two-leg-trigger {
+  display: block;
+  text-align: center;
+  margin: 2rem 0;
+}
+
+.rc-two-leg-feedback {
+  margin-top: 10px;
+  font-size: 0.9em;
+}
+  
+  .rc-two-leg-buttons {
+    margin-top: 1rem;
+  }
+  
+  .rc-two-leg-buttons button {
+    margin: 0 0.5rem;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+  }
+  
